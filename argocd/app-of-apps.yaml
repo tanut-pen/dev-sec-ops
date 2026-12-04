@@ -18,6 +18,7 @@ spec:
           - path: apps/custom_microservice
           - path: apps/vault
           - path: apps/bifrost
+          - path: apps/jenkins-dashboard
   template:
     metadata:
       name: '{{ .path.basename | replace "_" "-" }}'

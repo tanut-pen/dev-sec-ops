@@ -4,15 +4,12 @@ metadata:
   name: jenkins-dashboard
   namespace: monitor
 spec:
-  type: NodePort
+  internalTrafficPolicy: Cluster
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 3001
   selector:
     app.kubernetes.io/name: jenkins-dashboard
-  ports:
-    - port: 80
-      # By default and for convenience, the `targetPort` is set to
-      # the same value as the `port` field.
-      targetPort: 3001
-      # Optional field
-      # By default and for convenience, the Kubernetes control plane
-      # will allocate a port from a range (default: 30000-32767)
-      nodePort: 30007
+  sessionAffinity: None
+  type: ClusterIP

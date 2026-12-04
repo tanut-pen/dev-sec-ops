@@ -18,6 +18,9 @@ spec:
       containers:
       - name: jenkins-dashboard
         image: localhost:5000/jenkins-dashboard:latest
+        env:
+        - name: HOST
+          value: "0.0.0.0"
         imagePullPolicy: Always
         resources:
           requests:
