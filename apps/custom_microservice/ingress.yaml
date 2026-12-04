@@ -40,6 +40,6 @@ spec:
             pathType: Prefix
             backend:
               service:
-                name: jenkins-dashboard
+                name: devops-dashboard
                 port:
                   number: 80                  

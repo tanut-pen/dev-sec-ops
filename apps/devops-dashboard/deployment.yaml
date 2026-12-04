@@ -1,23 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: jenkins-dashboard
+  name: devops-dashboard
   namespace: monitor
   labels:
-    app.kubernetes.io/name: jenkins-dashboard
+    app.kubernetes.io/name: devops-dashboard
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app.kubernetes.io/name: jenkins-dashboard
+      app.kubernetes.io/name: devops-dashboard
   template:
     metadata:
       labels:
-        app.kubernetes.io/name: jenkins-dashboard
+        app.kubernetes.io/name: devops-dashboard
     spec:
       containers:
-      - name: jenkins-dashboard
-        image: localhost:5000/jenkins-dashboard:latest
+      - name: devops-dashboard
+        image: localhost:5000/devops-dashboard:latest
         env:
         - name: HOST
           value: "0.0.0.0"

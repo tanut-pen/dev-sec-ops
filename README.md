@@ -43,7 +43,7 @@ A GitOps-driven DevSecOps lab on Kubernetes. It bundles the CI/CD, security scan
 │   ├── harbor/
 │   ├── istio/
 │   ├── jenkins/                # Jenkins + demo and ZAP pipelines
-│   ├── jenkins-dashboard/
+│   ├── devops-dashboard/
 │   ├── kong/
 │   ├── kubernetes-mcp-server/
 │   ├── kubeseal/

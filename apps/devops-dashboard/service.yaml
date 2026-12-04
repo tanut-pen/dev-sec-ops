@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: jenkins-dashboard
+  name: devops-dashboard
   namespace: monitor
 spec:
   internalTrafficPolicy: Cluster
@@ -10,6 +10,6 @@ spec:
     protocol: TCP
     targetPort: 3001
   selector:
-    app.kubernetes.io/name: jenkins-dashboard
+    app.kubernetes.io/name: devops-dashboard
   sessionAffinity: None
   type: ClusterIP
