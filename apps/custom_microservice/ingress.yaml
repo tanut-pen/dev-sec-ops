@@ -25,6 +25,14 @@ spec:
                 name: httpbin
                 port:
                   number: 80
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: monitor-ingress
+  namespace: monitor
+spec:
+  rules:
     - host: devops.local
       http:
         paths:
@@ -34,4 +42,4 @@ spec:
               service:
                 name: jenkins-dashboard
                 port:
-                  number: 80
+                  number: 80                  
