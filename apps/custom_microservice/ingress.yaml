@@ -25,3 +25,13 @@ spec:
                 name: httpbin
                 port:
                   number: 80
+    - host: devops.local
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: jenkins-dashboard
+                port:
+                  number: 80
