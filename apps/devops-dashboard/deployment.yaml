@@ -18,6 +18,9 @@ spec:
       containers:
       - name: devops-dashboard
         image: localhost:5000/devops-dashboard:latest
+        envFrom:
+        - secretRef:
+            name: jenkins-dashboard-local-jira
         env:
         - name: HOST
           value: "0.0.0.0"
